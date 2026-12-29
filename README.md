@@ -1,107 +1,53 @@
 <div align="center">
 
-# Hi, I'm Daniel Quán 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Daniel Quán, Full Stack Software Engineer. TypeScript, React, Node.js and AWS. Guatemala." width="840"></picture>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=7DCFFF&center=true&vCenter=true&width=560&lines=Full+Stack+Developer;Angular%2C+Node.js+and+MongoDB;Based+in+Guatemala;Building+things+that+work" alt="Typing SVG" />
+<br>
+
+<a href="https://portfolio-dq-cruz.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/daniel-quán-2bb237243"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a>
 
 </div>
 
-<br>
+I build web apps end to end: interface, API, database and deployment. At TELUS Digital I built serverless services on AWS with Lambda, API Gateway, DynamoDB and IoT Core. I study systems engineering, and I also like software that moves real hardware.
 
-```bash
-$ whoami
-> Daniel Quán — Full Stack Developer
+I work in Spanish, English and Portuguese.
 
-$ cat about_me.txt
-> Full stack developer focused on Angular, Node.js, and MongoDB.
-> Also exploring mobile development and artificial intelligence.
+## Projects
 
-$ echo $LOCATION
-> Guatemala 🇬🇹
-```
+<div align="center">
 
-<br>
+<a href="https://github.com/dquancruz/finance-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rumbo-dark.svg"><img src="assets/rumbo-light.svg" alt="Rumbo: personal finance app for expenses, recurring payments and installments. NestJS, Next.js, MongoDB." width="410"></picture></a>
+<a href="https://github.com/dquancruz/engineering-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/engkit-dark.svg"><img src="assets/engkit-light.svg" alt="Engineering Toolkit: a CLI and browser utilities that automate everyday engineering work. TypeScript, Node.js, Preact." width="410"></picture></a>
+<a href="https://github.com/dquancruz/AI-Setup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-setup-dark.svg"><img src="assets/ai-setup-light.svg" alt="AI-Setup: one set of agents, skills and hooks for five AI coding tools. Shell, JavaScript." width="410"></picture></a>
+<a href="https://github.com/dquancruz/Feria-Promociones"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/feria-dark.svg"><img src="assets/feria-light.svg" alt="Feria de Promociones: fair RSVPs with time slots, discount rules and an admin panel. React, Express, PostgreSQL." width="410"></picture></a>
+<a href="https://github.com/dquancruz/task-manager-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tasks-dark.svg"><img src="assets/tasks-light.svg" alt="Task Manager: team tasks with department visibility and admin dashboards. Angular, Express, PostgreSQL." width="410"></picture></a>
+<a href="https://github.com/dquancruz/batak-board"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batak-dark.svg"><img src="assets/batak-light.svg" alt="Batak Board: a reflex game with 12 physical LED buttons and a live dashboard. Python, Raspberry Pi." width="410"></picture></a>
 
-## 🛠️ Tech Stack
+</div>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,py&theme=dark" />
-</p>
+Feria de Promociones is [live here](https://feria-de-promociones.up.railway.app).
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=angular,nodejs,express,mongodb,postgres,docker,aws,git,github,firebase&theme=dark" />
-</p>
+## Tools I use
 
-<br>
+<div align="center">
 
-## 🚀 Featured Projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-languages-dark.svg"><img src="assets/tools-languages-light.svg" alt="Languages: TypeScript, JavaScript, Python, C#, HTML, CSS, Sass, Bash, PowerShell" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-interface-dark.svg"><img src="assets/tools-interface-light.svg" alt="Interface: React, Next.js, Angular, Vue, Astro, Tailwind CSS, Bootstrap, Vite" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-api-dark.svg"><img src="assets/tools-api-light.svg" alt="API and services: Node.js, Express, NestJS, .NET, FastAPI" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-data-dark.svg"><img src="assets/tools-data-light.svg" alt="Data: PostgreSQL, MongoDB, SQLite, Redis, DynamoDB, Prisma" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-cloud-dark.svg"><img src="assets/tools-cloud-light.svg" alt="Cloud and delivery: AWS, Docker, GitHub Actions, Vercel, Firebase, Cloudflare, Nginx" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-systems-dark.svg"><img src="assets/tools-systems-light.svg" alt="Testing and systems: Vitest, Jest, Sentry, Git, Raspberry Pi, Ubuntu, Windows" width="410"></picture>
 
-### 🔹 Ubicasure
+</div>
 
-Police and fire station finder for Guatemala City, with an interactive map and an admin panel to manage the data.
+Also React Native, Expo, Drizzle, Hono, BullMQ, Zustand, Playwright, AWS CDK, SQL Server and Streamlit.
 
-![Angular](https://img.shields.io/badge/Angular-333333?style=for-the-badge&logo=angular&logoColor=DD0031)
-![Node.js](https://img.shields.io/badge/Node.js-333333?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![MongoDB](https://img.shields.io/badge/MongoDB-333333?style=for-the-badge&logo=mongodb&logoColor=47A248)
+## Activity
 
-🔗 [Demo](https://ubicasure-43ef4.web.app/) &nbsp;·&nbsp; 📂 [Repository](https://github.com/dquancruz/Ubicasure)
+<div align="center">
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=dquancruz&show_icons=true&title_color=62A6E8&text_color=A3B6C4&icon_color=D9A648&bg_color=121C25&border_color=33475A&border_radius=6"><img height="170" src="https://github-stats-extended.vercel.app/api?username=dquancruz&show_icons=true&title_color=14456E&text_color=48606F&icon_color=C08A2E&bg_color=FFFFFF&border_color=B4BEC5&border_radius=6" alt="GitHub stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=dquancruz&layout=compact&title_color=62A6E8&text_color=A3B6C4&icon_color=D9A648&bg_color=121C25&border_color=33475A&border_radius=6"><img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dquancruz&layout=compact&title_color=14456E&text_color=48606F&icon_color=C08A2E&bg_color=FFFFFF&border_color=B4BEC5&border_radius=6" alt="Most used languages"></picture>
 
-### 🔹 VentaOnline
-
-Full-stack online store: category catalog, search, shopping cart, and an admin panel for products and users.
-
-![Angular](https://img.shields.io/badge/Angular-333333?style=for-the-badge&logo=angular&logoColor=DD0031)
-![Node.js](https://img.shields.io/badge/Node.js-333333?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![MongoDB](https://img.shields.io/badge/MongoDB-333333?style=for-the-badge&logo=mongodb&logoColor=47A248)
-
-📂 [Repository](https://github.com/dquancruz/OnlineSales)
-
----
-
-### 🔹 Task Manager
-
-Internal task management system for business use: department-based assignment, time tracking, history, and performance dashboards for admins.
-
-![Angular](https://img.shields.io/badge/Angular-333333?style=for-the-badge&logo=angular&logoColor=DD0031)
-![Node.js](https://img.shields.io/badge/Node.js-333333?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-333333?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-
-🔗 [Demo](https://nexsolutions.space/login) &nbsp;·&nbsp; 📂 [Repository](https://github.com/dquancruz/Proyecto-Analisis)
-
----
-
-### 🔹 Bowling
-
-Bowling score calculator with a web interface, to keep track of a game automatically.
-
-![Python](https://img.shields.io/badge/Python-333333?style=for-the-badge&logo=python&logoColor=3776AB)
-
-🔗 [Demo](https://bowling-production-57c1.up.railway.app/) &nbsp;·&nbsp; 📂 [Repository](https://github.com/dquancruz/bowling)
-
-<br>
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=dquancruz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&border_radius=10" />
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dquancruz&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&border_radius=10" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=dquancruz&background=1A1B27&border=414868&stroke=414868&ring=BB9AF7&fire=F7768E&currStreakNum=C0CAF5&sideNums=C0CAF5&currStreakLabel=BB9AF7&sideLabels=7AA2F7&dates=565F89&hide_border=true&border_radius=10" />
-</p>
-
-<br>
-
-## 🌐 Let's Connect
-
-<p align="center">
-<a href="https://www.linkedin.com/in/daniel-quán-2bb237243"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://portfolio-dq-cruz.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-BB9AF7?style=for-the-badge&logoColor=white" /></a>
-</p>
-
-<br>
-
-<p align="center"><i>$ echo "Thanks for stopping by" 👋</i></p>
+</div>

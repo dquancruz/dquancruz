@@ -1,17 +1,17 @@
 """Genera los SVG del perfil (tema claro y oscuro).
 
-Uso: python assets/generate.py <carpeta src/assets/fonts de PortfolioDQCruz>
+Uso: python assets/generate.py <carpeta src/assets/fonts de PortfolioDQCruz> <carpeta icons de tandpfun/skill-icons>
 Requiere: pip install fonttools brotli
 El texto se convierte en trazos porque GitHub no carga fuentes dentro de un SVG.
 """
-import math, sys
+import math, re, sys
 from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
-FONTS, OUT = Path(sys.argv[1]), Path(__file__).parent
+FONTS, ICONS, OUT = Path(sys.argv[1]), Path(sys.argv[2]), Path(__file__).parent
 
 def load(name, **axes):
     f = TTFont(FONTS / name)
@@ -141,6 +141,33 @@ def card(c, draw, name, desc, tech):
     b += "".join(T(d, 26, 183 + i * 21, 16.5, c["sub"]) for i, d in enumerate(desc))
     return svg(410, 268, b + T(tech, 26, 235, 15, c["blue"], "bold"), name, css)
 
+# Iconos: https://github.com/tandpfun/skill-icons (licencia MIT, ver ICONS-LICENSE).
+TOOLS = [
+    ("languages", "Languages", "TypeScript JavaScript Python CS HTML CSS Sass Bash Powershell"),
+    ("interface", "Interface", "React NextJS Angular VueJS Astro TailwindCSS Bootstrap Vite"),
+    ("api", "API and services", "NodeJS ExpressJS NestJS DotNet FastAPI"),
+    ("data", "Data", "PostgreSQL MongoDB SQLite Redis DynamoDB Prisma"),
+    ("cloud", "Cloud and delivery", "AWS Docker GithubActions Vercel Firebase Cloudflare Nginx"),
+    ("systems", "Testing and systems", "Vitest Jest Sentry Git RaspberryPi Ubuntu Windows"),
+]
+
+def icon(name, theme, n):
+    f = next(p for p in (ICONS / f"{name}-{theme.title()}.svg", ICONS / f"{name}.svg") if p.exists())
+    s = re.sub(r"<\?xml.*?\?>|<!--.*?-->|<title>.*?</title>", "", f.read_text(encoding="utf-8"), flags=re.S).strip()
+    # Cada icono usa sus propios ids; con prefijo no chocan entre si.
+    s = re.sub(r'\bid="([^"]+)"', rf'id="i{n}-\1"', s)
+    s = re.sub(r"url\(#([^)]+)\)", rf"url(#i{n}-\1)", s)
+    s = re.sub(r'href="#([^"]+)"', rf'href="#i{n}-\1"', s)
+    attrs, body = re.match(r"<svg([^>]*)>(.*)</svg>", s, re.S).groups()
+    vb = re.search(r'viewBox="([^"]+)"', attrs)
+    keep = " ".join(re.findall(r'(?:xmlns:xlink|fill)="[^"]*"', attrs))
+    return f'<svg x="{26 + n % 6 * 62}" y="{62 + n // 6 * 60}" width="48" height="48" viewBox="{vb[1] if vb else "0 0 256 256"}" {keep}>{body}</svg>'
+
+def tools(c, theme, label, names):
+    names = names.split(); h = 134 if len(names) <= 6 else 194
+    b = frame(410, h, c) + T(label, 25, 41, 22, c["text"], "title")
+    return svg(410, h + 12, b + "".join(icon(n, theme, i) for i, n in enumerate(names)), label)
+
 def button(c, label, solid):
     p, end = text(label, 22, 29, 17, c["onblue"] if solid else c["blue"], "bold"); w = round(end + 22)
     return svg(w, 46, f'<rect x="1" y="1" width="{w-2}" height="44" rx="4" fill="{c["blue"] if solid else "none"}" stroke="{c["blue"]}" stroke-width="2"/>' + p, label)
@@ -148,4 +175,5 @@ def button(c, label, solid):
 for t, c in THEMES.items():
     files = {"header": header(c), "btn-portfolio": button(c, "Portfolio", True), "btn-linkedin": button(c, "LinkedIn", False)}
     files |= {s: card(c, *rest) for s, *rest in CARDS}
+    files |= {f"tools-{s}": tools(c, t, label, names) for s, label, names in TOOLS}
     for n, s in files.items(): (OUT / f"{n}-{t}.svg").write_text(s, encoding="utf-8")

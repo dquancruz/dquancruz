@@ -32,9 +32,16 @@ Feria de Promociones is [live here](https://feria-de-promociones.up.railway.app)
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,cs,react,nextjs,angular,tailwind,nodejs,express,nestjs,dotnet,postgres,mongodb,aws,docker&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,py,cs,react,nextjs,angular,tailwind,nodejs,express,nestjs,dotnet,postgres,mongodb,aws,docker&perline=8&theme=light" alt="TypeScript, JavaScript, Python, C#, React, Next.js, Angular, Tailwind CSS, Node.js, Express, NestJS, .NET, PostgreSQL, MongoDB, AWS, Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-languages-dark.svg"><img src="assets/tools-languages-light.svg" alt="Languages: TypeScript, JavaScript, Python, C#, HTML, CSS, Sass, Bash, PowerShell" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-interface-dark.svg"><img src="assets/tools-interface-light.svg" alt="Interface: React, Next.js, Angular, Vue, Astro, Tailwind CSS, Bootstrap, Vite" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-api-dark.svg"><img src="assets/tools-api-light.svg" alt="API and services: Node.js, Express, NestJS, .NET, FastAPI" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-data-dark.svg"><img src="assets/tools-data-light.svg" alt="Data: PostgreSQL, MongoDB, SQLite, Redis, DynamoDB, Prisma" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-cloud-dark.svg"><img src="assets/tools-cloud-light.svg" alt="Cloud and delivery: AWS, Docker, GitHub Actions, Vercel, Firebase, Cloudflare, Nginx" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-systems-dark.svg"><img src="assets/tools-systems-light.svg" alt="Testing and systems: Vitest, Jest, Sentry, Git, Raspberry Pi, Ubuntu, Windows" width="410"></picture>
 
 </div>
+
+Also React Native, Expo, Drizzle, Hono, BullMQ, Zustand, Playwright, AWS CDK, SQL Server and Streamlit.
 
 ## Activity
 
